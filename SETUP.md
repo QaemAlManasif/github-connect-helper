@@ -1,5 +1,7 @@
 # Set up Github Connect with the Github Connect Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/github-connect-setup](https://qaemdev.com/guides/github-connect-setup)**.
+
 Github Connect puts your GitHub notifications, pull requests, Actions runs, issues and contribution graph on the XENEON EDGE. The widget gets its data through the Github Connect Helper, a free app for Windows, which also holds your GitHub sign-in. You install the helper, import the widget, then approve a code on github.com: there's no password to type and no token to paste.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.

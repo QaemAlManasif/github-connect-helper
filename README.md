@@ -28,4 +28,8 @@ Settings > Apps > Installed apps > **Github Connect Helper** > Uninstall. Its da
 
 ## Support
 
-[Setup guide](SETUP.md)
+- **Setup guide:** [qaemdev.com/guides/github-connect-setup](https://qaemdev.com/guides/github-connect-setup)
+- **Product page:** [qaemdev.com/products/github-connect](https://qaemdev.com/products/github-connect)
+- **Help:** [qaemdev.com/support](https://qaemdev.com/support)
+
+A copy of the setup guide is also in [SETUP.md](SETUP.md).
